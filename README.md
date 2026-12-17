@@ -13,3 +13,4 @@ Para trocar uma imagem, suba com outro nome.
 | Pasta | Uso |
 |---|---|
 | `aulao/` | sequência do Aulão ENEM (out–nov/2026) |
+| `match-pro/` | e-mails do match pro (dez/2026) |
